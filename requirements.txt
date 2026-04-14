@@ -1,0 +1,21 @@
+# 重庆大学智能汽车技术学院人工智能技术-机器学习课程作业-银行营销数据集机器学习分析项目依赖
+
+# 核心数据科学库
+pandas>=1.3.0
+numpy>=1.21.0
+
+# 数据可视化
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# 机器学习库
+scikit-learn>=1.0.0
+
+# 类别不均衡处理 (可选，用于SMOTE算法)
+imbalanced-learn>=0.9.0
+
+# Jupyter Notebook支持 (可选，用于交互式分析)
+jupyter>=1.0.0
+
+# 项目在Python 3.7+上测试通过
+# 安装所有依赖: pip install -r requirements.txt
